@@ -56,7 +56,9 @@
       ['.legal-shortcuts a:nth-child(4)', 'Shapey Coach: Terms of use ↗'],
       ['.legal-body .top a', '↑ back to top'],
       ['.site-footer span:nth-child(2)', 'Built with care.'],
-      ['.site-footer a', 'Legal notice'],
+      ['.legal-shortcuts a:nth-child(5)', 'This website: Privacy policy ↗'],
+      ['.site-footer a[href="impressum.html"]', 'Legal notice'],
+      ['.site-footer a[href="datenschutz.html"]', 'Privacy'],
     ],
     attr: [
       ['.feature-visual img', 'alt', 'Shapey Coach: app preview from the App Store'],
