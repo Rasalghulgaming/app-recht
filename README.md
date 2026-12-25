@@ -10,6 +10,8 @@ Statische Website ohne Build-Schritt, externe Schriftarten oder neue Laufzeit-Ab
 - `styles.css`: gemeinsame Gestaltung und responsive Ansichten.
 - `navigation.js`: öffnet eingeklappte Rechtstexte bei Aufruf bestehender Anker-URLs.
 - `privacy-ura.html` und `impressum.html`: bisherige eigenständige Dokumente mit unveränderten URLs.
+- `privacy-jisr.html`: Datenschutzerklärung für Jisr (im App-Profil und bei Apple verlinkt, URL nicht ändern).
+- `woerterbuch-jisr.html` und `daten/`: offene Wörterbuchdaten von Jisr unter CC BY-SA 4.0 (Lizenzpflicht, bei neuen Wörterbuch-Ständen mit aktualisieren).
 - `assets/`: App-Icons und Shapey-Store-Vorschau aus den öffentlichen Apple-Store-Einträgen (abgerufen am 16.10.2026).
 
 Die fünf iOS-Apps wurden mit Apples öffentlicher Entwicklerliste abgeglichen. Die bereits vorhandene IM Elektro Lernapp bleibt als sechster Eintrag erhalten. Google-Play-Links sind nur für die beim Abruf erreichbaren Einträge Ura, EBT und SimpleChess enthalten.
